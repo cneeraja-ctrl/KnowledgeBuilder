@@ -1,0 +1,43 @@
+name: knowledge_builder
+description: A new Flutter project
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_tts: ^4.2.2   # ✅ keep only ONE dependencies section
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/words.json
+    - assets/fun_facts.json
+    - assets/idioms.json
+    - assets/quotes.json
+    - assets/ministory.json
+    - assets/thoughts.json
+    - assets/grammar_tips.json
+    - assets/homophones.json
+    - assets/tongue_twisters.json
+    - assets/phrasal_verbs.json
+  
+
+

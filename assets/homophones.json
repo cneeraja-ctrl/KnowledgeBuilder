@@ -1,0 +1,42 @@
+[
+  {
+    "words": ["Pair", "Pear"],
+    "meanings": [
+      "Pair – two of something.",
+      "Pear – a sweet fruit."
+    ],
+    "example": "She bought a pair of shoes and a pear from the market."
+  },
+  {
+    "words": ["Right", "Write"],
+    "meanings": [
+      "Right – correct or a direction.",
+      "Write – to form letters or words on paper."
+    ],
+    "example": "It is right to write neatly."
+  },
+  {
+    "words": ["Flour", "Flower"],
+    "meanings": [
+      "Flour – powder from grains used in baking.",
+      "Flower – the colorful part of a plant."
+    ],
+    "example": "She used flour to bake a cake and placed a flower on top."
+  },
+  {
+    "words": ["Sea", "See"],
+    "meanings": [
+      "Sea – a large body of salt water.",
+      "See – to look with the eyes."
+    ],
+    "example": "I can see the sea from my window."
+  },
+  {
+    "words": ["Knight", "Night"],
+    "meanings": [
+      "Knight – a warrior given a title in medieval times.",
+      "Night – the dark part of the day."
+    ],
+    "example": "The knight rode out at night."
+  }
+]

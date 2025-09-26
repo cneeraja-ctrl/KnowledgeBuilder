@@ -1,0 +1,26 @@
+name: knowledge_builder
+description: A Flutter app for learning
+version: 1.0.0+1
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/advanced_words.png
+    - assets/fun_fact.png
+    - assets/grammar_tips.png
+    - assets/idiom.png
+    - assets/ministory.png
+    - assets/phrasal_verb.png
+    - assets/pronunciation.png
+    - assets/quote.png
+    - assets/thought.png
+    - assets/tongue_twister.png
+    - assets/vocabulary.png
